@@ -1,0 +1,236 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section id="hero" class="hero-section">
+    <ul class="circles">
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+    <div class="container">
+        <div class="hero-content">
+            <img src="{{ url_for('static', filename='images/profile_pic.jpg') }}" alt="Antony Joe"
+                style="width: 150px; height: 150px; border-radius: 50%; border: 4px solid var(--accent); margin-bottom: 2rem; object-fit: cover;">
+            <h1>Hi, I'm <span class="highlight">Antony Joe</span></h1>
+            <p class="subtitle"><span class="typing-text"></span><span class="cursor">|</span></p>
+            <a href="#contact" class="btn">Get in Touch</a>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>I am a Master of Computer Applications (MCA) student at Rajagiri College of Social Sciences, Kochi. I
+                    have a strong foundation in software development, with a special focus on Mobile App Development
+                    using Flutter and Web Development. I am a creative thinker and problem solver, always eager to learn
+                    new technologies and apply them to build real-world solutions.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-item">Flutter</div>
+                <div class="skill-item">Dart</div>
+                <div class="skill-item">Python</div>
+                <div class="skill-item">Java</div>
+                <div class="skill-item">HTML/CSS</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">PHP</div>
+                <div class="skill-item">MySQL</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="what-i-do" class="section bg-alt">
+    <div class="container">
+        <h2 class="section-title">What I Do</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Mobile App Development</h3>
+                <p>Building high-performance, cross-platform mobile applications using Flutter and Dart. I focus on
+                    smooth animations and intuitive user interfaces.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>Web Development</h3>
+                <p>Creating responsive and dynamic websites using HTML, CSS, JavaScript, and Flask. I ensure your web
+                    presence is modern and effective.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-pencil-ruler"></i>
+                </div>
+                <h3>UI/UX Design</h3>
+                <p>Designing clean, user-centric interfaces. I believe in designs that are not just visually appealing
+                    but also highly functional and accessible.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="education" class="section">
+    <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">2025 - 2027 (Expected)</div>
+                <div class="timeline-content">
+                    <h3>Master of Computer Applications (MCA)</h3>
+                    <p>Rajagiri College of Social Sciences (RCSS), Kochi</p>
+                    <p>Current Semester: 2</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2022 - 2025</div>
+                <div class="timeline-content">
+                    <h3>Bachelor of Computer Applications (BCA)</h3>
+                    <p>St. Berchmans College (SBC), Changanasserry</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2022</div>
+                <div class="timeline-content">
+                    <h3>Class XII (CBSE)</h3>
+                    <p>Rajagiri Christu Jayanthi Public School, Kochi</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2020</div>
+                <div class="timeline-content">
+                    <h3>Class X (CBSE)</h3>
+                    <p>Rajagiri Christu Jayanthi Public School, Kochi</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section bg-alt">
+    <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="far fa-folder folder-icon"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>STYLE AI (BCA Major Project)</h3>
+                    <p>A comprehensive AI-powered application integrating Computer Vision and Machine Learning.
+                        Developed using Python, Flutter, and Web technologies.</p>
+                    <div class="project-tags">
+                        <span>Python</span><span>Flutter</span><span>OpenCV</span><span>TensorFlow</span><span>Scikit-learn</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="far fa-folder folder-icon"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>To-Do Mobile Application</h3>
+                    <p>A cross-platform task management app built with Flutter and Dart. Features include CRUD
+                        operations and local storage for persistent data.</p>
+                    <div class="project-tags">
+                        <span>Flutter</span><span>Dart</span><span>Mobile</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="far fa-folder folder-icon"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Turf Management System</h3>
+                    <p>A full-stack web application for turf booking. Includes user authentication, booking management,
+                        and an admin panel.</p>
+                    <div class="project-tags">
+                        <span>PHP</span><span>MySQL</span><span>JS</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="far fa-folder folder-icon"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Internship Project</h3>
+                    <p>Completed a Monsoon Internship in Flutter and Dart at ICT Academy of Kerala, developing a
+                        complete mobile application.</p>
+                    <div class="project-tags">
+                        <span>Internship</span><span>App Dev</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="achievements" class="section">
+    <div class="container">
+        <h2 class="section-title">Achievements</h2>
+        <ul style="max-width: 800px; margin: 0 auto; list-style-type: none; padding: 0;">
+            <li
+                style="background: var(--bg-card); padding: 1rem; margin-bottom: 1rem; border-radius: 8px; border: 1px solid var(--accent); color: var(--text-main);">
+                <strong style="color: var(--accent);">Head Coordinator</strong> – Gaming Event, Magnera 2024
+                (Department Fest)
+            </li>
+            <li
+                style="background: var(--bg-card); padding: 1rem; margin-bottom: 1rem; border-radius: 8px; border: 1px solid var(--accent); color: var(--text-main);">
+                <strong style="color: var(--accent);">1st Prize</strong> – Escape Room Challenge, Nexcore
+                Intercollegiate Fest, Feb 2024
+            </li>
+            <li
+                style="background: var(--bg-card); padding: 1rem; margin-bottom: 1rem; border-radius: 8px; border: 1px solid var(--accent); color: var(--text-main);">
+                <strong style="color: var(--accent);">2nd Prize</strong> – Mr. Detective, AGAROSH 2K24
+                Intercollegiate Fest, Jan 2024
+            </li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact" class="section bg-alt">
+    <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-content">
+            <p>I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.
+            </p>
+
+            <div class="contact-info">
+                <a href="mailto:tony.akkarakalam@gmail.com" class="contact-link">tony.akkarakalam@gmail.com</a>
+                <p style="margin-bottom: 0.5rem; color: var(--text-heading); font-weight: 600;">+91 9567689795</p>
+                <p style="color: var(--text-muted);">Kochi, Kerala</p>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/antony-joe-083444322" target="_blank" class="contact-link"
+                    style="font-size: 1rem; border: 1px solid var(--accent); padding: 0.5rem 1.5rem; border-radius: 4px;">LinkedIn</a>
+                <a href="https://github.com/tony-akkarakalam" target="_blank" class="contact-link"
+                    style="font-size: 1rem; border: 1px solid var(--accent); padding: 0.5rem 1.5rem; border-radius: 4px;">GitHub</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">My Resume</h2>
+        <div class="resume-container" style="text-align: center;">
+            <div class="resume-actions" style="margin-bottom: 2rem;">
+                <a href="{{ url_for('static', filename='resume.pdf') }}" class="btn btn-primary" download>Download
+                    Resume</a>
+                <a href="{{ url_for('static', filename='resume.pdf') }}" class="btn btn-primary" target="_blank">View in
+                    New Tab</a>
+            </div>
+            <div class="resume-preview">
+                <embed src="{{ url_for('static', filename='resume.pdf') }}" type="application/pdf" width="100%"
+                    height="800px" />
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

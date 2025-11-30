@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antony Joe | Portfolio</title>
+
+    <!-- SEO Meta Description -->
+    <meta name="description"
+        content="Portfolio of Antony Joe - Flutter Developer, Web Developer, and UI/UX Enthusiast based in Kochi. Explore my projects in mobile app development and web technologies.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpg" href="{{ url_for('static', filename='images/profile_pic.jpg') }}">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&family=Open+Sans:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS with cache busting -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=2">
+</head>
+
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen">
+        <div class="splash-content">
+            <div class="logo-wrapper">
+                <span class="logo-text">AJ</span>
+            </div>
+            <div class="loading-line"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="{{ url_for('home') }}#hero" class="logo">AJ.<span class="highlight">PORTFOLIO</span></a>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="{{ url_for('home') }}#about">About</a></li>
+                <li><a href="{{ url_for('home') }}#education">Education</a></li>
+                <li><a href="{{ url_for('home') }}#projects">Projects</a></li>
+                <li><a href="{{ url_for('gallery') }}">Gallery</a></li>
+                <li><a href="{{ url_for('resume') }}">Resume</a></li>
+                <li><a href="{{ url_for('home') }}#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Antony Joe. Built with precision.</p>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/antony-joe-083444322" target="_blank"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/tony-akkarakalam" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="mailto:tony.akkarakalam@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <a href="#" id="scroll-to-top" title="Go to top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Custom JS with cache busting -->
+    <script src="{{ url_for('static', filename='js/script.js') }}?v=2"></script>
+</body>
+
+</html>
