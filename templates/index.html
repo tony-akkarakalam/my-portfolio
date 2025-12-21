@@ -14,7 +14,7 @@
     </ul>
     <div class="container">
         <div class="hero-content">
-            <img src="{{ url_for('static', filename='images/profile_pic.jpg') }}" alt="Antony Joe"
+            <img src="{{ url_for('static', filename='images/profile_pic.jpg') }}?v=3" alt="Antony Joe"
                 style="width: 150px; height: 150px; border-radius: 50%; border: 4px solid var(--accent); margin-bottom: 2rem; object-fit: cover;">
             <h1>Hi, I'm <span class="highlight">Antony Joe</span></h1>
             <p class="subtitle"><span class="typing-text"></span><span class="cursor">|</span></p>
@@ -124,7 +124,8 @@
                 <div class="project-header">
                     <i class="far fa-folder folder-icon"></i>
                     <div class="project-links">
-                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="{{ url_for('gallery') }}#style-ai" title="View Gallery"><i
+                                class="fas fa-images"></i></a>
                     </div>
                 </div>
                 <div class="project-info">
@@ -140,7 +141,8 @@
                 <div class="project-header">
                     <i class="far fa-folder folder-icon"></i>
                     <div class="project-links">
-                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="{{ url_for('gallery') }}#todo-app" title="View Gallery"><i
+                                class="fas fa-images"></i></a>
                     </div>
                 </div>
                 <div class="project-info">
@@ -220,7 +222,6 @@
 
             <div class="contact-info">
                 <a href="mailto:tony.akkarakalam@gmail.com" class="contact-link">tony.akkarakalam@gmail.com</a>
-                <p style="margin-bottom: 0.5rem; color: var(--text-heading); font-weight: 600;">+91 9567689795</p>
                 <p style="color: var(--text-muted);">Kochi, Kerala</p>
             </div>
 

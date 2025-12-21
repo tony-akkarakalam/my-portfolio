@@ -81,3 +81,19 @@ Render will now build your website. You will see logs scrolling in the "Events" 
 *   Once it says **"Live"** or **"Your service is live"**, click the URL at the top left (e.g., `https://antony-joe-portfolio.onrender.com`).
 
 **Congratulations! Your portfolio is now online!**
+
+---
+
+## How to Update Your Website
+
+Making changes is easy! Render will automatically update your live site whenever you push changes to GitHub.
+
+1.  **Make changes** to your code locally (e.g., update text, add images, change colors).
+2.  **Open your terminal** in the project folder.
+3.  **Run these commands:**
+    ```bash
+    git add .
+    git commit -m "Updated my portfolio"
+    git push
+    ```
+4.  **Done!** Render will detect the new commit and automatically update your website in a few minutes.

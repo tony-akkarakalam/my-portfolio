@@ -469,8 +469,9 @@ h6 {
 
 .skill-item:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 20px -10px rgba(2, 12, 27, 0.7);
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.2);
     background-color: var(--accent-glow);
+    border-color: var(--accent);
 }
 
 /* Services */
@@ -493,7 +494,7 @@ h6 {
 .service-card:hover {
     transform: translateY(-10px);
     border-bottom-color: var(--accent);
-    box-shadow: 0 20px 30px -15px rgba(2, 12, 27, 0.7);
+    box-shadow: 0 5px 15px rgba(0, 243, 255, 0.2);
 }
 
 .service-icon {
@@ -588,7 +589,7 @@ h6 {
 .project-card:hover {
     transform: translateY(-7px);
     border-color: var(--accent);
-    box-shadow: 0 20px 30px -10px rgba(2, 12, 27, 0.9);
+    box-shadow: 0 5px 15px rgba(0, 243, 255, 0.2);
 }
 
 .project-header {
